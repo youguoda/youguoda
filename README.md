@@ -32,7 +32,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/youguoda/youguoda/main/assets/telemetry-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/youguoda/youguoda/main/assets/telemetry-light.svg"><img alt="Telemetry — 700 contributions in the past 12 months, 47 in the last 30 days" src="https://raw.githubusercontent.com/youguoda/youguoda/main/assets/telemetry-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/youguoda/youguoda/main/assets/telemetry-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/youguoda/youguoda/main/assets/telemetry-light.svg"><img alt="Telemetry — 737 contributions in the past 12 months, 84 in the last 30 days" src="https://raw.githubusercontent.com/youguoda/youguoda/main/assets/telemetry-dark.svg" width="100%"></picture>
 </p>
 
 <div align="center">
@@ -41,17 +41,17 @@
 
 | Metric | Value |
 | :-- | --: |
-| Contributions · past 12 months | 700 |
-| Commits · past 12 months | 662 |
+| Contributions · past 12 months | 737 |
+| Commits · past 12 months | 696 |
 | Peak day · 2026-10-02 | 124 |
-| Last 30 days | 47 (+46 vs prior 30) |
-| C# | 52.8% |
-| Python | 11.5% |
-| TypeScript | 10.2% |
-| HTML | 9.4% |
-| Other (13 languages) | 16.0% |
+| Last 30 days | 84 (+83 vs prior 30) |
+| C# | 54.0% |
+| Python | 11.2% |
+| TypeScript | 10.0% |
+| HTML | 9.2% |
+| Other (13 languages) | 15.6% |
 
-<sub>Synced 2026-12-30 UTC · public activity only</sub>
+<sub>Synced 2026-12-31 UTC · public activity only</sub>
 </details>
 </div>
 
