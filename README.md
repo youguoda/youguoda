@@ -51,7 +51,7 @@
 | HTML | 9.2% |
 | Other (13 languages) | 15.6% |
 
-<sub>Synced 2026-12-31 UTC · public activity only</sub>
+<sub>Synced 2027-01-01 UTC · public activity only</sub>
 </details>
 </div>
 
